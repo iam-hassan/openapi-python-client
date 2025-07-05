@@ -1,7 +1,9 @@
+{% macro template(property, source) %}
 {% if property.required %}
-        {{ property.python_name }} = datetime.fromisoformat(d["{{ property.name }}"])
+{{ property.python_name }} = datetime.fromisoformat({{ source }})
 {% else %}
-        {{ property.python_name }} = None
-        if ({{ property.python_name }}_string := d.get("{{ property.name }}")) is not None:
-            {{ property.python_name }} = datetime.fromisoformat(cast(str, {{ property.python_name }}_string))
+{{ property.python_name }} = None
+if {{ source }} is not None:
+    {{ property.python_name }} = datetime.fromisoformat(cast(str, {{ source }}))
 {% endif %}
+{% endmacro %}
