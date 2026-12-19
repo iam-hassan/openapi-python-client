@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@openapi-generators](https://github.com/openapi-generators) in [openapi-generators/openapi-python-client](https://github.com/openapi-generators/openapi-python-client).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 ![Run Checks](https://github.com/openapi-generators/openapi-python-client/workflows/Run%20Checks/badge.svg)
 [![codecov](https://codecov.io/gh/openapi-generators/openapi-python-client/branch/main/graph/badge.svg)](https://codecov.io/gh/triaxtec/openapi-python-client)
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](https://lbesson.mit-license.org/)
